@@ -1,0 +1,172 @@
+/* == css global == */
+html {
+    font-family: "Heebo", sans-serif;
+    font-size: clamp(1rem, calc(0.5rem + 2vw), 3rem);
+}
+
+/* == header == */
+header nav ul li {
+    text-align: center;
+    padding: 7vw 0 0 0;
+}
+
+/* == banner == */
+section.banner {
+    padding: 10vw 3vw 10vw 3vw;
+    text-align: center;
+}
+
+section.banner h1 {
+    font-size: 2rem;
+}
+
+section.banner p a {
+    background: #FF6464;
+    color: white;
+    padding: 7px 10px 7px 10px;
+    display: inline-block;
+    border-radius: 2px;
+}
+
+section.banner p {
+    margin: 2vw 0vw 2vw 0vw;
+}
+
+section.rc-posts {
+    background: #EDF7FA;
+    padding: 5vw 3vw 5vw 3vw;
+}
+
+section.rc-posts h2 {
+    text-align: center;
+    font-size: 1.1rem;
+    margin: 0 0 5vw 0;
+}
+
+section.rc-posts ul li {
+    background: white;
+    margin: 5vw 0 5vw 0;
+    padding: 8vw 5vw 8vw 5vw;
+    border-radius: 10px;
+}
+
+section.rc-posts ul li h3 {
+    font-size: 1.7rem;
+    font-weight: 700;
+}
+
+section.rc-posts ul li p {
+    padding: 3vw 0 3vw 0;
+    line-height: 1.4rem;
+}
+
+section.ft-works h2 {
+    text-align: center;
+    font-size: 1.1rem;
+    padding: 5vw 3vw 5vw 3vw;
+    ;
+}
+
+section.ft-works ul li img {
+    width: 100%;
+}
+
+section.ft-works ul li {
+    padding: 6vw 3vw 6vw 3vw;
+}
+
+section.ft-works ul li h3 {
+    font-size: 1.7rem;
+    font-weight: 600;
+    padding: 5vw 0 5vw 0;
+}
+
+section.ft-works ul li p {
+    padding: 3vw 0 3vw 0;
+    line-height: 1.4rem;
+}
+
+section.ft-works p.cat {
+    color: gray;
+}
+
+section.ft-works p.cat span {
+    background: #21243d;
+    color: white;
+    padding: 5px 10px 5px 10px;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+footer{
+    text-align: center;
+    
+}
+footer a{
+        display: inline;
+        margin:10px 20px 10px 20px ;
+    }
+section.topo h1 {
+    
+    font-size: 2.5rem;
+    padding: 3vw 0 3vw 4vw;
+}
+
+section.topo h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    padding: 0 0 4vw 5vw;
+    
+
+}
+
+section.topo h3 span{
+
+    background-color: #de5c5c;
+    border-radius: 50px;
+    color: white;
+    font-size: 1.3rem;
+    padding: 0 2vw 0 2vw
+}
+
+section.topo h3{
+    padding:2vw 2vw 4vw 4vw;
+    font-size: 1.3rem;
+    
+}
+
+section.topo p{
+    padding: 2vw 2vw 4vw 4vw;
+}
+
+div.estatisticas{
+    padding: 2vw 2vw 4vw 4vw;
+
+}
+
+section.Heading h2{
+    font-size: 1.8rem;
+    font-weight: bolder;
+    padding: 2vw 0 2vw 4vw;
+}
+section.Heading h3 span{
+    background-color: #de5c5c;
+    border-radius: 50px;
+    color: white;
+    font-size: 1.3rem;
+    padding: 0 2vw 0 2vw;
+}
+
+section.Heading h3{
+   padding:2vw 2vw 4vw 4vw;
+    font-size: 1.3rem;
+
+}
+
+section.Heading p{
+    padding: 2vw 0 2vw 4vw;
+}
+
+div.carro{
+    padding: 2vw 2vw 4vw 4vw;
+}
